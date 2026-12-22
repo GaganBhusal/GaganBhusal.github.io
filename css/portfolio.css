@@ -191,10 +191,6 @@
             margin-bottom: 0;
         }
 
-        .port-status-badge.badge-blue {
-            color: #0d47a1;
-            background: #e3f2fd;
-        }
 
         .port-status-dot {
             width: 7px;
@@ -203,9 +199,6 @@
             border-radius: 50%;
         }
 
-        .port-status-dot.dot-blue {
-            background: #1976d2;
-        }
 
         .port-actions {
             display: flex;
@@ -875,3 +868,57 @@
             text-transform: uppercase;
             letter-spacing: 0.3px;
         }
+
+
+/* Portfolio controls and project media */
+.social-icon-btn, .modal-action-link {color:var(--text-main)}
+.social-icon-btn:hover, .details:hover, #playback:hover {color:#1b5e20}
+.port-interests {color:#444}
+
+.port-card {min-width:0}
+.port-card-media-box {height:auto;aspect-ratio:16/9;box-sizing:border-box;background:white}
+.port-card-media-box img,.modal-media-box img {object-fit:contain;background:white}
+.port-card:hover .port-card-media-box :is(video,img) {transform:none}
+.port-card-footer-row {flex-wrap:wrap;gap:5px}
+.details,#playback {border:none;font:inherit;color:#333;font-size:.85rem;cursor:pointer;background:transparent;padding:4px 0}
+.details {margin-left:auto;font-weight:600}
+.details:hover,#playback:hover {text-decoration:underline}
+@media(min-width:768px) {
+ .port-card-featured .port-card-header {min-height:3.05rem}
+}
+@media(max-width:760px){
+ .portfolio-wrap {padding:22px 16px}
+ .port-nav {margin-bottom:28px}
+ .port-hero {grid-template-columns:1fr;position:relative;margin-bottom:36px}
+ .port-hero-photo {position:absolute;top:0;right:0;width:68px;height:68px}
+ .port-badges-row,.port-title {margin-right:78px}
+ .port-badges-row {margin-bottom:10px}
+ .port-status-badge {font-size:.74rem;line-height:1.4}
+ .port-status-dot {flex-shrink:0}
+ .port-title {font-size:clamp(1.55rem,7vw,2.2rem)}
+ .port-section-header {flex-wrap:wrap;gap:6px}
+ .port-section-title {font-size:1.21rem}
+ .port-links {gap:12px}
+ .port-card {padding:16px}
+}
+@media(max-width:760px){
+ .port-nav{position:relative;gap:10px;padding-bottom:16px}
+ .port-links{width:100%;justify-content:space-between}
+ .port-links .port-btn-accent{position:absolute;right:0;top:0;padding:4px 12px}
+ .port-section-header:has(#playback){align-items:center;flex-wrap:nowrap}
+ #playback{white-space:nowrap}
+}
+
+.gaits {display:grid; grid-template-columns:1fr 1fr; margin:22px 0 12px; padding:18px 0; border-block:1px solid var(--border-color)}
+.gaits div+div {padding-left:18px; border-left:1px solid var(--border-color)}
+.gaits dt,.sim-note,.other-projects small {color:var(--text-muted); font-size:.88rem; line-height:1.5}
+.gaits dd {margin:3px 0 0; font-size:clamp(1.18rem,3vw,1.85rem); font-weight:600; letter-spacing:-.04em; color:#111}
+.sim-note {margin:0}
+.other-projects {margin-top:26px; border-block:1px solid var(--border-color)}
+.other-projects summary {cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:20px 0; list-style:none}
+.other-projects summary::-webkit-details-marker {display:none}
+.other-projects strong {font-size:1.14rem; letter-spacing:-.025em}
+.other-projects small {display:block; margin-top:3px}
+.other-projects summary::after {content:'+'; font-size:1.7rem; color:#1b5e20; line-height:1}
+.other-projects[open] summary::after {content:'−'}
+.other-projects summary:hover strong {color:#1b5e20}

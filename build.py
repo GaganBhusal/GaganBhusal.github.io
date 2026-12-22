@@ -6,7 +6,7 @@ Combines modular files from:
   - sections/research-interests.html
   - sections/experience.html
   - sections/education.html
-  - sections/skills.html
+  - sections/projects.html
   - projects/*.html
 into the standalone root index.html for GitHub Pages.
 """
@@ -16,17 +16,6 @@ import re
 import json
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-
-PROJECT_ORDER = [
-    'unitree-go2',
-    'unitree-g1',
-    'alphazero',
-    'ghost-net',
-    'satellite-sr',
-    'pinn',
-    'stem-quadruped',
-    'transformer'
-]
 
 def parse_project_file(filepath, pid):
     with open(filepath, 'r', encoding='utf-8') as f:
@@ -152,48 +141,6 @@ def parse_project_file(filepath, pid):
         'specs': specs
     }
 
-def generate_card_html(p):
-    pid = p['pid']
-    featured_class = ' port-card-featured' if p['is_featured'] else ''
-    dot_html = '<span class="port-media-dot"></span>' if p['has_dot'] else ''
-    badge_html = f'<span class="port-media-badge">{dot_html}{p["badge_label"]}</span>' if p['badge_label'] else ''
-
-    card_tags = []
-    for t in p['tags'][:6]:
-        cls = 'port-tag port-tag-status' if 'In Progress' in t else 'port-tag'
-        card_tags.append(f'                            <span class="{cls}">{t}</span>')
-    tags_html = '\n'.join(card_tags)
-
-    footer_row = f'''                        <div class="port-card-footer-row">
-                            {p['footer_slot']}
-                        </div>''' if p['footer_slot'] else ''
-
-    card = f'''                <!-- {p["title"]} -->
-                <div class="port-card{featured_class}" data-project-id="{pid}">
-                    <div class="port-card-top">
-                        <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                {p["title"]}
-                            </h3>
-                            <span class="port-card-date">{p["date"]}</span>
-                        </div>
-                        <div class="port-card-media-box">
-                            {p['card_media_html']}
-                            {badge_html}
-                        </div>
-                        <p class="port-card-desc">
-                            {p["card_desc"]}
-                        </p>
-                    </div>
-                    <div>
-                        <div class="port-card-tags">
-{tags_html}
-                        </div>
-{footer_row}
-                    </div>
-                </div>'''
-    return card
-
 def build():
     print("Building standalone portfolio...")
     with open(os.path.join(BASE_DIR, 'template.html'), 'r', encoding='utf-8') as f:
@@ -211,23 +158,23 @@ def build():
     interests_html = read_section('research-interests.html')
     exp_html = read_section('experience.html')
     edu_html = read_section('education.html')
-    skills_html = read_section('skills.html')
+    projects_html = read_section('projects.html')
 
     # Inject research interests into bio if placeholder is present
     if '{{RESEARCH_INTERESTS}}' in bio_html:
         bio_html = bio_html.replace('{{RESEARCH_INTERESTS}}', interests_html)
 
-    # Read projects
-    projects_list = []
+    # Load details only for cards present in the two homepage grids.
     projects_data_dict = {}
-    cards_html_list = []
-
-    for pid in PROJECT_ORDER:
+    for pid in re.findall(r'data-project-id="([a-z0-9-]+)"', projects_html):
+        detail_path = os.path.join(BASE_DIR, 'projects', f'{pid}.json')
+        if os.path.exists(detail_path):
+            with open(detail_path, encoding='utf-8') as detail:
+                projects_data_dict[pid] = json.load(detail)
+            continue
         p_path = os.path.join(BASE_DIR, 'projects', f'{pid}.html')
         if os.path.exists(p_path):
             p = parse_project_file(p_path, pid)
-            projects_list.append(p)
-            cards_html_list.append(generate_card_html(p))
 
             projects_data_dict[pid] = {
                 'title': p['title'],
@@ -243,16 +190,16 @@ def build():
                 'specs': p['specs']
             }
 
-    grid_html = '\n\n'.join(cards_html_list)
-    projects_json = json.dumps(projects_data_dict, indent=12)
+        else:
+            raise FileNotFoundError(p_path)
+    projects_json = json.dumps(projects_data_dict, indent=4, ensure_ascii=False)
 
     # Replace template placeholders
     output = template.replace('{{BIO}}', bio_html)
     output = output.replace('{{RESEARCH_INTERESTS}}', interests_html)
-    output = output.replace('{{PROJECTS_GRID}}', grid_html)
+    output = output.replace('{{PROJECTS}}', projects_html)
     output = output.replace('{{EXPERIENCE}}', exp_html)
     output = output.replace('{{EDUCATION}}', edu_html)
-    output = output.replace('{{SKILLS}}', skills_html)
     output = output.replace('{{PROJECTS_DATA_JSON}}', projects_json)
 
     out_path = os.path.join(BASE_DIR, 'index.html')

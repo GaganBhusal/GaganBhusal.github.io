@@ -1,0 +1,20 @@
+{
+    "title": "Go2 · Independent gait experiments",
+    "status": "2026",
+    "date": "2026",
+    "tags": [
+        "Genesis",
+        "Reinforcement learning",
+        "Terrain"
+    ],
+    "badge": "Genesis",
+    "links": [
+        {
+            "text": "Project on GitHub ↗",
+            "external": true,
+            "url": "https://github.com/GaganBhusal/Quadruped-Locomotion-Reinforcement-Learning"
+        }
+    ],
+    "overview": "In this independent simulation project, I trained a Go2 to move at different speeds over uneven ground. All results here come from Genesis.",
+    "architecture": "I compared a slower gait at about 0.6 m/s with a faster gait around 5 m/s. I varied terrain and training conditions and tested the policies on flat ground, bumps and stairs."
+}

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gagan Bhusal | Robotics &amp; Machine Learning Portfolio</title>
-    <meta name="description" content="Portfolio of Gagan Bhusal — Robotics &amp; ML Researcher focusing on Sim-to-Real Legged Locomotion, Deep RL, and Edge Intelligence.">
+    <title>Gagan Bhusal | Robotics &amp; Reinforcement Learning</title>
+    <meta name="description" content="Portfolio of Gagan Bhusal — Robotics and reinforcement learning at Pulchowk Campus. Quadruped locomotion, humanoid motion imitation and hardware deployment.">
     <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body class="portfolio-body">
@@ -20,7 +20,6 @@
                 <a href="#projects">Projects</a>
                 <a href="#experience">Experience</a>
                 <a href="#education">Education</a>
-                <a href="#skills">Skills</a>
                 <a href="assets/cv_gagan.pdf" target="_blank" rel="noopener noreferrer" class="port-btn-outline" title="View CV / Resume">
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -38,14 +37,7 @@
         <section class="port-hero">
             <div>
                 <div class="port-badges-row">
-                    <div class="port-status-badge">
-                        <span class="port-status-dot"></span>
-                        R&amp;D Intern at Robotics Association of Nepal (RAN)
-                    </div>
-                    <div class="port-status-badge">
-                        <span class="port-status-dot"></span>
-                        Research Assistant in Satellite Image Super-Resolution
-                    </div>
+                    <span class="port-status-badge"><span class="port-status-dot"></span>Robotics &amp; Reinforcement Learning</span>
                 </div>
                 <h1 class="port-title">Gagan Bhusal</h1>
                 <p class="port-lead">
@@ -61,7 +53,7 @@
                             <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
                         </svg>
                     </a>
-                    <a href="https://www.linkedin.com/in/gagan-bhusal" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/in/gaganbhusal" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn" aria-label="LinkedIn">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
                         </svg>
@@ -75,284 +67,151 @@
                     </a>
                 </div>
             </div>
-            <img src="assets/photo.jpg" alt="Gagan Bhusal" class="port-hero-photo">
+            <img src="assets/photo.jpg" alt="Gagan Bhusal" class="port-hero-photo" fetchpriority="high">
         </section>
 
         <!-- Selected Projects Showcase -->
         <section id="projects" class="port-section">
             <div class="port-section-header">
                 <h2 class="port-section-title">Selected Projects &amp; Research</h2>
-                <span class="port-section-subtitle">Click any project to view technical overview &amp; demos</span>
+                <span class="port-section-subtitle"><button id="playback">Pause demos</button></span>
             </div>
 
             <div class="port-grid port-grid-2">
-                <!-- Unitree Go2 Sim-to-Real Quadruped Locomotion -->
-                <div class="port-card port-card-featured" data-project-id="unitree-go2">
+                <article class="port-card port-card-featured" data-project-id="unitree-go2">
                     <div class="port-card-top">
                         <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                Unitree Go2 Sim-to-Real Quadruped Locomotion
-                            </h3>
+                            <h3 class="port-card-title">Unitree Go2 Sim-to-Real Quadruped Locomotion</h3>
                             <span class="port-card-date">2026</span>
                         </div>
-                        <div class="port-card-media-box">
-                            <video autoplay loop muted playsinline poster="assets/projects/unitree-go2.jpg" preload="auto">
-                                <source src="assets/projects/unitree-go2.mp4" type="video/mp4">
-                            </video>
-                            <span class="port-media-badge"><span class="port-media-dot"></span>SIM-TO-REAL DEMO</span>
-                        </div>
-                        <p class="port-card-desc">
-                            Trained an asymmetric actor-critic locomotion policy across 4,096 parallel environments in <strong>Genesis simulator</strong> with aggressive domain randomization. Transferred <strong>zero-shot</strong> to the physical Unitree Go2 via low-level CycloneDDS, validating stable standing, push recovery, and blind omnidirectional walking.
-                        </p>
+                        <div class="port-card-media-box"><video autoplay loop muted playsinline poster="assets/projects/unitree-go2.jpg">
+                    <source src="assets/projects/unitree-go2.mp4" type="video/mp4">
+                </video></div>
+                        <p class="port-card-desc">Trained an asymmetric actor-critic locomotion policy across 4,096 parallel environments in <strong>Genesis simulator</strong> with aggressive domain randomization. Transferred <strong>zero-shot</strong> to the physical Unitree Go2 via low-level CycloneDDS, validating stable standing, push recovery, and blind omnidirectional walking.</p>
                     </div>
                     <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">Genesis</span>
-                            <span class="port-tag">PPO</span>
-                            <span class="port-tag">Unitree Go2</span>
-                            <span class="port-tag">Domain Randomization</span>
-                            <span class="port-tag">Sim-to-Real</span>
-                            <span class="port-tag">CycloneDDS</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <a href="https://github.com/GaganBhusal/go2_sim2real" target="_blank" rel="noopener noreferrer" class="port-card-ext-link" onclick="event.stopPropagation();">Read full write-up &amp; code ↗</a>
-                        </div>
+                        <div class="port-card-tags"><span class="port-tag">Genesis</span><span class="port-tag">PPO</span><span class="port-tag">CycloneDDS</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/GaganBhusal/unitree-go2-sim2real">GitHub ↗</a></div>
                     </div>
-                </div>
-
-                <!-- Unitree G1 Humanoid Motion Imitation -->
-                <div class="port-card port-card-featured" data-project-id="unitree-g1">
+                </article>
+                <article class="port-card port-card-featured" data-project-id="unitree-g1">
                     <div class="port-card-top">
                         <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                Unitree G1 Humanoid Motion Imitation
-                            </h3>
+                            <h3 class="port-card-title">Unitree G1 Humanoid Motion Imitation</h3>
                             <span class="port-card-date">2026</span>
                         </div>
-                        <div class="port-card-media-box">
-                            <video autoplay loop muted playsinline poster="assets/projects/unitree-g1.jpg" preload="auto">
-                                <source src="assets/projects/unitree-g1.mp4" type="video/mp4">
-                            </video>
-                            <span class="port-media-badge"><span class="port-media-dot"></span>WHOLE-BODY IMITATION</span>
-                        </div>
-                        <p class="port-card-desc">
-                            Developed an end-to-end whole-body motion imitation pipeline for the 23-DOF Unitree G1 humanoid robot. Recovers 3D human motion from monocular video via GVHMR, retargets trajectories to G1 kinematics via GMR, and trains robust tracking controllers using <strong>Asymmetric Actor-Critic (PPO)</strong> in Genesis and Mjlab simulators.
-                        </p>
+                        <div class="port-card-media-box"><video autoplay loop muted playsinline poster="assets/projects/unitree-g1.jpg">
+                    <source src="assets/projects/unitree-g1.mp4" type="video/mp4">
+                </video></div>
+                        <p class="port-card-desc">Developed an end-to-end whole-body motion imitation pipeline for the 23-DOF Unitree G1 humanoid robot. Recovers 3D human motion from monocular video via GVHMR, retargets trajectories to G1 kinematics via GMR, and trains robust tracking controllers using <strong>Asymmetric Actor-Critic (PPO)</strong> in Genesis and Mjlab simulators.</p>
                     </div>
                     <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">Unitree G1</span>
-                            <span class="port-tag">Genesis Simulator</span>
-                            <span class="port-tag">Mjlab</span>
-                            <span class="port-tag">Motion Imitation</span>
-                            <span class="port-tag">Asymmetric PPO</span>
-                            <span class="port-tag">Kinematic Retargeting</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <span class="port-card-ext-link">Minor Project</span> · <a href="https://github.com/GaganBhusal/unitree-g1-motion-imitation" target="_blank" rel="noopener noreferrer" class="port-card-ext-link" onclick="event.stopPropagation();">GitHub ↗</a>
-                        </div>
+                        <div class="port-card-tags"><span class="port-tag">GVHMR</span><span class="port-tag">GMR</span><span class="port-tag">mjlab</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/GaganBhusal/unitree-g1-motion-imitation">GitHub ↗</a></div>
                     </div>
-                </div>
-
-                <!-- AlphaZero from Scratch for Connect-4 Agent -->
-                <div class="port-card" data-project-id="alphazero">
+                </article>
+                <article class="port-card" data-project-id="stem-quadruped">
                     <div class="port-card-top">
                         <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                AlphaZero from Scratch for Connect-4 Agent
-                            </h3>
+                            <h3 class="port-card-title">Open-Source 8-DOF Quadruped Robot</h3>
                             <span class="port-card-date">2025</span>
                         </div>
-                        <div class="port-card-media-box">
-                            <img src="assets/projects/alphazero.jpg" alt="AlphaZero from Scratch for Connect-4 Agent" loading="lazy">
-                            <span class="port-media-badge">MCTS EVALUATION</span>
-                        </div>
-                        <p class="port-card-desc">
-                            PyTorch implementation of DeepMind's AlphaZero algorithm for two-player Connect-4. Uses Monte Carlo Tree Search (MCTS), a residual policy value neural network, and self-play data generation without human domain knowledge. Outperformed depth-10 Minimax agents.
-                        </p>
+                        <div class="port-card-media-box"><video autoplay loop muted playsinline poster="assets/projects/stem-quadruped.jpg">
+                    <source src="assets/projects/stem-quadruped.mp4" type="video/mp4">
+                </video></div>
+                        <p class="port-card-desc">Co-engineered an open-source 8-DOF quadruped robot. Implemented inverse kinematics on an Arduino for real time leg trajectory planning and control, and deployed a custom on-device wake-word model on an ESP-32 for voice command triggers.</p>
                     </div>
                     <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">PyTorch</span>
-                            <span class="port-tag">Deep RL</span>
-                            <span class="port-tag">MCTS</span>
-                            <span class="port-tag">Self-Play</span>
-                            <span class="port-tag">Connect4</span>
-                            <span class="port-tag">ResNet</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <a href="https://github.com/GaganBhusal/Self-Play-RL-Alphazero" target="_blank" rel="noopener noreferrer" class="port-card-ext-link" onclick="event.stopPropagation();">GitHub ↗</a>
-                        </div>
+                        <div class="port-card-tags"><span class="port-tag">Inverse kinematics</span><span class="port-tag">Arduino</span><span class="port-tag">ESP32</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/Third-World-Nerd/Robot-Dog-STEM-Kit">GitHub ↗</a></div>
                     </div>
-                </div>
-
-                <!-- Ghost-Net: Edge AI Forest Bioacoustics -->
-                <div class="port-card" data-project-id="ghost-net">
+                </article>
+                <article class="port-card" data-project-id="independent">
                     <div class="port-card-top">
                         <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                Ghost-Net: Edge AI Forest Bioacoustics
-                            </h3>
+                            <h3 class="port-card-title">Go2 · Independent gait experiments</h3>
                             <span class="port-card-date">2026</span>
                         </div>
-                        <div class="port-card-media-box">
-                            <img src="assets/projects/ghost-net.jpg" alt="Ghost-Net: Edge AI Forest Bioacoustics" loading="lazy">
-                            <span class="port-media-badge">MFCC SPECTROGRAM</span>
-                        </div>
-                        <p class="port-card-desc">
-                            Autonomous bioacoustic surveillance node for detecting illegal logging (chainsaws), gunshots, and weather patterns. Designed an ultra-compact CNN trained on MFCC audio spectrograms, quantized to INT8 with 74.6% accuracy, and deployed onto an ESP-32 microcontroller with TensorFlow Lite Micro.
-                        </p>
+                        <p class="port-card-desc">I trained two Go2 gaits in Genesis to explore how speed and terrain affect balance. I tested the policies on flat ground, small bumps and stairs.</p>
+                        <dl class="gaits">
+                            <div><dt>Slow gait</dt><dd>≈ 0.6 m/s</dd></div>
+                            <div><dt>Fast gait</dt><dd>≈ 5 m/s</dd></div>
+                        </dl>
+                        <p class="sim-note">Simulated speeds from my independent work, separate from the hardware trials at RAN.</p>
                     </div>
                     <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">TinyML</span>
-                            <span class="port-tag">ESP32</span>
-                            <span class="port-tag">TensorFlow Lite Micro</span>
-                            <span class="port-tag">Audio CNN</span>
-                            <span class="port-tag">MFCC</span>
-                            <span class="port-tag">INT8 Quantization</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <span class="port-card-ext-link">ESP32 Prototype</span>
-                        </div>
+                        <div class="port-card-tags"><span class="port-tag">Genesis</span><span class="port-tag">Gait learning</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/GaganBhusal/Quadruped-Locomotion-Reinforcement-Learning">GitHub ↗</a></div>
                     </div>
-                </div>
-
-                <!-- Satellite Image Super-Resolution & Spatial Upscaling -->
-                <div class="port-card" data-project-id="satellite-sr">
+                </article>
+            </div>
+            <details class="other-projects">
+                <summary>
+                    <span><strong>Other projects</strong><small>AlphaZero, embedded audio, machine translation and scientific computing</small></span>
+                </summary>
+                <div class="port-grid port-grid-2">
+                <article class="port-card" data-project-id="alphazero">
                     <div class="port-card-top">
                         <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                Satellite Image Super-Resolution & Spatial Upscaling
-                            </h3>
-                            <span class="port-card-date">2026 · Current</span>
-                        </div>
-                        <div class="port-card-media-box">
-                            <img src="assets/projects/satellite.png" alt="Satellite Image Super-Resolution & Spatial Upscaling" loading="lazy">
-                            <span class="port-media-badge">4X SUPER-RESOLUTION</span>
-                        </div>
-                        <p class="port-card-desc">
-                            Contributing to a PhD research project on deep learning-based spatial super-resolution for multi-band satellite imagery. Built data pipelines processing paired large-scale UAV ground-truth tiles with spatial-leakage prevention, and benchmarked CNN vs. Vision Transformer restoration backbones in PyTorch. <em>Unpublished, under NDA.</em>
-                        </p>
-                    </div>
-                    <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">PyTorch</span>
-                            <span class="port-tag">Computer Vision</span>
-                            <span class="port-tag">Vision Transformers</span>
-                            <span class="port-tag">Super-Resolution</span>
-                            <span class="port-tag">Geospatial UAV</span>
-                            <span class="port-tag">Large-Scale Data</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <span class="port-card-ext-link">Research Assistant · Under NDA</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Physics-Informed Neural Networks (PINNs) -->
-                <div class="port-card" data-project-id="pinn">
-                    <div class="port-card-top">
-                        <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                Physics-Informed Neural Networks (PINNs)
-                            </h3>
+                            <h3 class="port-card-title">AlphaZero from Scratch for Connect-4 Agent</h3>
                             <span class="port-card-date">2025</span>
                         </div>
-                        <div class="port-card-media-box">
-                            <img src="assets/projects/pinn.jpg" alt="Physics-Informed Neural Networks (PINNs)" loading="lazy">
-                            <span class="port-media-badge">2D PDE FLOW FIELD</span>
-                        </div>
-                        <p class="port-card-desc">
-                            Deep learning framework for solving arbitrary non-linear ODEs and PDEs without labeled data, validated against the 1D heat equation. Includes an interactive Streamlit application supporting user-defined equations and 3D solution visualization.
-                        </p>
+                        <div class="port-card-media-box"><img loading="lazy" src="assets/projects/alphazero.jpg" alt="AlphaZero from Scratch for Connect-4 Agent"></div>
+                        <p class="port-card-desc">PyTorch implementation of DeepMind's AlphaZero algorithm for two-player Connect-4. Uses Monte Carlo Tree Search (MCTS), a residual policy value neural network, and self-play data generation without human domain knowledge. Outperformed depth-10 Minimax agents.</p>
                     </div>
                     <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">SciML</span>
-                            <span class="port-tag">PyTorch</span>
-                            <span class="port-tag">Differential Equations</span>
-                            <span class="port-tag">Streamlit</span>
-                            <span class="port-tag">PINNs</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <a href="https://github.com/GaganBhusal/PINN-Differential-Equations" target="_blank" rel="noopener noreferrer" class="port-card-ext-link" onclick="event.stopPropagation();">GitHub ↗</a>
-                        </div>
+                        <div class="port-card-tags"><span class="port-tag">MCTS</span><span class="port-tag">Self-play</span><span class="port-tag">ResNet</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/GaganBhusal/Self-Play-RL-Alphazero">GitHub ↗</a></div>
                     </div>
-                </div>
-
-                <!-- Open-Source 8-DOF Quadruped Robot -->
-                <div class="port-card" data-project-id="stem-quadruped">
+                </article>
+                <article class="port-card" data-project-id="ghost-net">
                     <div class="port-card-top">
                         <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                Open-Source 8-DOF Quadruped Robot
-                            </h3>
-                            <span class="port-card-date">2025</span>
+                            <h3 class="port-card-title">Ghost-Net: Edge AI Forest Bioacoustics</h3>
+                            <span class="port-card-date">2026</span>
                         </div>
-                        <div class="port-card-media-box">
-                            <video autoplay loop muted playsinline poster="assets/projects/stem-quadruped.jpg" preload="auto">
-                                <source src="assets/projects/stem-quadruped.mp4" type="video/mp4">
-                            </video>
-                            <span class="port-media-badge"><span class="port-media-dot"></span>HARDWARE DEMO</span>
-                        </div>
-                        <p class="port-card-desc">
-                            Co-engineered an open-source 8-DOF quadruped robot. Implemented inverse kinematics on an Arduino for real time leg trajectory planning and control, and deployed a custom on-device wake-word model on an ESP-32 for voice command triggers.
-                        </p>
+                        <div class="port-card-media-box"><img loading="lazy" src="assets/projects/ghost-net.jpg" alt="Ghost-Net: Edge AI Forest Bioacoustics"></div>
+                        <p class="port-card-desc">Autonomous bioacoustic surveillance node for detecting illegal logging (chainsaws), gunshots, and weather patterns. Designed an ultra-compact CNN trained on MFCC audio spectrograms, quantized to INT8 with 74.6% accuracy, and deployed onto an ESP-32 microcontroller with TensorFlow Lite Micro.</p>
                     </div>
                     <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">Embedded Robotics</span>
-                            <span class="port-tag">Inverse Kinematics</span>
-                            <span class="port-tag">Arduino</span>
-                            <span class="port-tag">ESP32</span>
-                            <span class="port-tag">Quadruped Robot</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <a href="https://github.com/Third-World-Nerd/Robot-Dog-STEM-Kit" target="_blank" rel="noopener noreferrer" class="port-card-ext-link" onclick="event.stopPropagation();">GitHub ↗</a>
-                        </div>
+                        <div class="port-card-tags"><span class="port-tag">TinyML</span><span class="port-tag">ESP32</span><span class="port-tag">INT8</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/GaganBhusal/Ghost-Net">GitHub ↗</a></div>
                     </div>
-                </div>
-
-                <!-- English to Nepali Machine Translation with Custom Transformer -->
-                <div class="port-card" data-project-id="transformer">
+                </article>
+                <article class="port-card" data-project-id="transformer">
                     <div class="port-card-top">
                         <div class="port-card-header">
-                            <h3 class="port-card-title">
-                                English to Nepali Machine Translation with Custom Transformer
-                            </h3>
+                            <h3 class="port-card-title">English to Nepali Machine Translation with Custom Transformer</h3>
                             <span class="port-card-date">2024–2025</span>
                         </div>
-                        <div class="port-card-media-box">
-                            <img src="assets/projects/transformer.jpg" alt="English to Nepali Machine Translation with Custom Transformer" loading="lazy">
-                            <span class="port-media-badge">SELF-ATTENTION MAP</span>
-                        </div>
-                        <p class="port-card-desc">
-                            Built an encoder-decoder Transformer from scratch in PyTorch. Hand-coded multi-head self-attention, positional embeddings, causal masking, and evaluated translation performance from English to Nepali with BLEU and chrF scoring.
-                        </p>
+                        <div class="port-card-media-box"><img loading="lazy" src="assets/projects/transformer.jpg" alt="English to Nepali Machine Translation with Custom Transformer"></div>
+                        <p class="port-card-desc">Built an encoder-decoder Transformer from scratch in PyTorch. Hand-coded multi-head self-attention, positional embeddings, causal masking, and evaluated translation performance from English to Nepali with BLEU and chrF scoring.</p>
                     </div>
                     <div>
-                        <div class="port-card-tags">
-                            <span class="port-tag">PyTorch</span>
-                            <span class="port-tag">Transformers</span>
-                            <span class="port-tag">NLP</span>
-                            <span class="port-tag">Attention</span>
-                            <span class="port-tag">Machine Translation</span>
-                        </div>
-                        <div class="port-card-footer-row">
-                            <a href="https://github.com/GaganBhusal/english-nepali-machine-translation-with-custom-transformer" target="_blank" rel="noopener noreferrer" class="port-card-ext-link" onclick="event.stopPropagation();">GitHub ↗</a>
-                        </div>
+                        <div class="port-card-tags"><span class="port-tag">PyTorch</span><span class="port-tag">Beam search</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/GaganBhusal/english-nepali-machine-translation-with-custom-transformer">GitHub ↗</a></div>
                     </div>
-                </div>
+                </article>
+                <article class="port-card" data-project-id="pinn">
+                    <div class="port-card-top">
+                        <div class="port-card-header">
+                            <h3 class="port-card-title">Physics-Informed Neural Networks (PINNs)</h3>
+                            <span class="port-card-date">2025</span>
+                        </div>
+                        <div class="port-card-media-box"><img loading="lazy" src="assets/projects/pinn.jpg" alt="Physics-Informed Neural Networks (PINNs)"></div>
+                        <p class="port-card-desc">Deep learning framework for solving arbitrary non-linear ODEs and PDEs without labeled data, validated against the 1D heat equation. Includes an interactive Streamlit application supporting user-defined equations and 3D solution visualization.</p>
+                    </div>
+                    <div>
+                        <div class="port-card-tags"><span class="port-tag">PyTorch</span><span class="port-tag">Streamlit</span></div>
+                        <div class="port-card-footer-row"><a class="port-card-ext-link" target="_blank" rel="noopener noreferrer" href="https://github.com/GaganBhusal/PINN-Differential-Equations">GitHub ↗</a></div>
+                    </div>
+                </article>
             </div>
+            </details>
         </section>
-
-        <!-- Professional Experience (from sections/experience.html) -->
-<!-- Professional Experience -->
         <section id="experience" class="port-section">
             <div class="port-section-header">
                 <h2 class="port-section-title">Experience</h2>
-                <span class="port-section-subtitle">Research &bull; Engineering Roles</span>
             </div>
 
             <!-- RAN -->
@@ -362,13 +221,13 @@
                         <span class="port-exp-role">Research &amp; Development Intern</span> &mdash;
                         <span class="port-exp-org">Robotics Association of Nepal (RAN)</span>
                     </div>
-                    <span class="port-exp-date">May 2026 – Present</span>
+                    <span class="port-exp-date">May 2026 – October 2026</span>
                 </div>
                 <ul class="port-exp-bullets">
-                    <li>Owned the low-level sim-to-real deployment pipeline for the <strong>Unitree Go2 quadruped</strong>, engineering custom CycloneDDS communication bridges, hardware joint mappings, and two-phase Kp/Kd gain scheduling to eliminate sim-to-hardware observation mismatches.</li>
-                    <li>Delivered a standardized policy deployment and safety watchdog toolkit used by lab researchers to benchmark learning-based locomotion controllers safely on physical robot hardware.</li>
-                    <li>Collaborated closely with RAN hardware and robotics team members during physical trials to diagnose motor thermal limits, calibrate IMU state estimators, and validate zero-shot push recovery and omnidirectional walking.</li>
-                </ul>
+<li>Owned the low-level sim-to-real deployment pipeline for the <strong>Unitree Go2 quadruped</strong>, engineering custom CycloneDDS communication bridges, hardware joint mappings, and two-phase Kp/Kd gain scheduling to eliminate sim-to-hardware observation mismatches.</li>
+<li>Delivered a standardized policy deployment and safety watchdog toolkit used by lab researchers to benchmark learning-based locomotion controllers safely on physical robot hardware.</li>
+<li>Collaborated closely with RAN hardware and robotics team members during physical trials to diagnose motor thermal limits, calibrate IMU state estimators, and validate zero-shot push recovery and omnidirectional walking.</li>
+</ul>
             </div>
 
             <!-- Satellite RA -->
@@ -407,7 +266,6 @@
         <section id="education" class="port-section">
             <div class="port-section-header">
                 <h2 class="port-section-title">Education</h2>
-                <span class="port-section-subtitle">Academics &bull; Degree</span>
             </div>
 
             <div class="port-exp-card">
@@ -421,50 +279,6 @@
             </div>
         </section>
 
-        <!-- Technical Skills (from sections/skills.html) -->
-<!-- Technical Skills -->
-        <section id="skills" class="port-section">
-            <div class="port-section-header">
-                <h2 class="port-section-title">Technical Skills &amp; Stack</h2>
-                <span class="port-section-subtitle">Languages, Frameworks, Simulation &amp; Embedded</span>
-            </div>
-
-            <div class="port-skills-cat">
-                <div class="port-skills-cat-title">Programming Languages</div>
-                <div class="port-skills-list">
-                    <span class="port-skill-pill">Python</span>
-                    <span class="port-skill-pill">C</span>
-                    <span class="port-skill-pill">C++</span>
-                    <span class="port-skill-pill">Bash</span>
-                    <span class="port-skill-pill">Markdown / LaTeX</span>
-                </div>
-            </div>
-
-            <div class="port-skills-cat">
-                <div class="port-skills-cat-title">Machine Learning &amp; Research</div>
-                <div class="port-skills-list">
-                    <span class="port-skill-pill">PyTorch</span>
-                    <span class="port-skill-pill">Deep Reinforcement Learning (PPO, SAC)</span>
-                    <span class="port-skill-pill">Computer Vision</span>
-                    <span class="port-skill-pill">OpenCV</span>
-                </div>
-            </div>
-
-            <div class="port-skills-cat">
-                <div class="port-skills-cat-title">Robotics, Simulation &amp; Embedded</div>
-                <div class="port-skills-list">
-                    <span class="port-skill-pill">MuJoCo</span>
-                    <span class="port-skill-pill">Genesis Simulator</span>
-                    <span class="port-skill-pill">ROS2</span>
-                    <span class="port-skill-pill">Unitree Go2</span>
-                    <span class="port-skill-pill">Unitree G1</span>
-                    <span class="port-skill-pill">TinyML</span>
-                    <span class="port-skill-pill">TensorFlow Lite Micro</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer / Contact -->
         <footer class="port-footer">
             <div>
                 &copy; 2026 Gagan Bhusal &bull; Kathmandu, Nepal
@@ -475,7 +289,7 @@
                         <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
                     </svg>
                 </a>
-                <a href="https://www.linkedin.com/in/gagan-bhusal" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/gaganbhusal" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn" aria-label="LinkedIn">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                         <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
                     </svg>
@@ -506,267 +320,256 @@
     <!-- Script for Interactive Project Details -->
     <script>
         const projectsData = {
-            "unitree-go2": {
-                        "title": "Unitree Go2 Sim-to-Real Quadruped Locomotion",
-                        "status": "Completed \u00b7 Oct 2026",
-                        "badge": "Sim-to-Real RL",
-                        "date": "2026",
-                        "tags": [
-                                    "Genesis",
-                                    "PPO",
-                                    "Unitree Go2",
-                                    "Domain Randomization",
-                                    "Sim-to-Real",
-                                    "CycloneDDS"
-                        ],
-                        "links": [
-                                    {
-                                                "text": "go2_sim2real \u2197",
-                                                "url": "https://github.com/GaganBhusal/go2_sim2real",
-                                                "external": true
-                                    }
-                        ],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <video autoplay loop muted playsinline poster=\"assets/projects/unitree-go2.jpg\" controls style=\"width: 100%; max-height: 440px; object-fit: contain; background: #000; display: block;\">\n                    <source src=\"assets/projects/unitree-go2.mp4\" type=\"video/mp4\">\n                </video>\n                    </div>",
-                        "overview": "Reinforcement learning locomotion policy trained in Genesis simulator and deployed zero-shot onto the physical Unitree Go2 quadruped. Hardware validation demonstrated stable standing, push recovery, and blind omnidirectional walking.",
-                        "architecture": "Asymmetric actor-critic (PPO via rsl_rl) trained across 4,096 parallel environments in Genesis with aggressive domain randomization (mass, friction, pushes, actuator PD gains). Commands stream directly over low-level CycloneDDS at 500 Hz.",
-                        "demos": [],
-                        "specs": [
-                                    "Hardware: Unitree Go2 Quadruped (12 actuated DOF)",
-                                    "Interface: Unitree SDK 2 + CycloneDDS (500 Hz LowCmd)",
-                                    "Simulation: Genesis Simulator (4,096 parallel envs)",
-                                    "Policy: Asymmetric Actor-Critic (PPO via rsl_rl)"
-                        ]
-            },
-            "unitree-g1": {
-                        "title": "Unitree G1 Humanoid Motion Imitation",
-                        "status": "Completed \u00b7 2026",
-                        "badge": "Humanoid Robotics",
-                        "date": "2026",
-                        "tags": [
-                                    "Unitree G1",
-                                    "Genesis Simulator",
-                                    "Mjlab",
-                                    "Motion Imitation",
-                                    "Asymmetric PPO",
-                                    "Kinematic Retargeting"
-                        ],
-                        "links": [
-                                    {
-                                                "text": "unitree-g1-motion-imitation \u2197",
-                                                "url": "https://github.com/GaganBhusal/unitree-g1-motion-imitation",
-                                                "external": true
-                                    }
-                        ],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <video autoplay loop muted playsinline poster=\"assets/projects/unitree-g1.jpg\" controls style=\"width: 100%; max-height: 440px; object-fit: contain; background: #000; display: block;\">\n                    <source src=\"assets/projects/unitree-g1.mp4\" type=\"video/mp4\">\n                </video>\n                    </div>",
-                        "overview": "An end-to-end whole-body motion imitation pipeline for the 23-DOF Unitree G1 humanoid robot. Instead of manual trajectory tracking or hand-tuned keyframing, this system learns human-like dynamic motions directly from monocular video demonstrations.",
-                        "architecture": "The pipeline consists of three core stages:\n                <ol class=\"modal-bullets\" style=\"list-style-type: decimal; padding-left: 22px; margin-top: 10px;\">\n                    <li><strong>Human Pose Extraction:</strong> Extract 3D human motion sequences from monocular video demonstrations using GVHMR.</li>\n                    <li><strong>Kinematic Retargeting:</strong> Map human joint trajectories to the kinematic tree, range of motion, and joint limits of the Unitree G1 via GMR.</li>\n                    <li><strong>Asymmetric Actor-Critic RL:</strong> Train an asymmetric actor-critic policy with PPO in Genesis and Mjlab simulators using motion-matching and balance rewards.</li>\n                </ol>",
-                        "demos": [
-                                    {
-                                                "title": "Simulated Motion Imitation &amp; Evaluation",
-                                                "desc": "Demonstrated accurate retargeting and robust simulation of dynamic human motions (including complex turns, kicks, and whole-body agility) in both Genesis and Mjlab simulators with stable ground contact and balance.",
-                                                "metrics": []
-                                    }
-                        ],
-                        "specs": [
-                                    "Platform: Unitree G1 Humanoid Robot (23-DOF)",
-                                    "Status: Completed \u00b7 Minor Project",
-                                    "Pose Estimation: GVHMR (General Video Human Motion Recovery)",
-                                    "Kinematic Retargeting: GMR (Geometric Motion Retargeting)",
-                                    "Policy Training: Genesis Simulator &amp; Mjlab + Asymmetric PPO",
-                                    "Repository: <a href=\"https://github.com/GaganBhusal/unitree-g1-motion-imitation\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: inherit; text-decoration: underline;\">unitree-g1-motion-imitation \u2197</a>"
-                        ]
-            },
-            "alphazero": {
-                        "title": "AlphaZero from Scratch for Connect-4 Agent",
-                        "status": "Completed \u00b7 2025",
-                        "badge": "Deep Reinforcement Learning",
-                        "date": "2025",
-                        "tags": [
-                                    "PyTorch",
-                                    "Deep RL",
-                                    "MCTS",
-                                    "Self-Play",
-                                    "Connect4",
-                                    "ResNet"
-                        ],
-                        "links": [
-                                    {
-                                                "text": "GitHub Repository \u2197",
-                                                "url": "https://github.com/GaganBhusal/Self-Play-RL-Alphazero",
-                                                "external": true
-                                    }
-                        ],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/alphazero.jpg\" alt=\"AlphaZero from Scratch for Connect-4 Agent\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
-                        "overview": "A clean PyTorch implementation of DeepMind's AlphaZero algorithm built from first scratch for two player zero sum perfect information board games (here for Connect-4). The system learns from zero prior knowledge strictly through Monte Carlo Tree Search (MCTS) and self-play data generation.",
-                        "architecture": "Built with an asymmetric MCTS engine utilizing the PUCT (Polynomial Upper Confidence Trees) exploration formula. Features a shared deep Residual Convolutional Neural Network (ResNet) trunk with two output heads: a policy head predicting move probability distributions, and a value head predicting expected game outcomes in [-1, 1]. Self-play incorporates Dirichlet noise at the search root to encourage exploration.",
-                        "demos": [
-                                    {
-                                                "title": "Benchmark Against Depth-10 Minimax",
-                                                "desc": "Validated the trained AlphaZero model on Connect4 against a Minimax agent equipped with alpha-beta pruning up to search depth 10. AlphaZero achieved a 100% win rate against the benchmark after self-play training, demonstrating superhuman tactical depth without hardcoded heuristics.",
-                                                "metrics": []
-                                    }
-                        ],
-                        "specs": [
-                                    "Framework:  PyTorch",
-                                    "Neural Architecture: Residual Network (ResNet) with dual policy/value heads",
-                                    "Search Engine: Monte Carlo Tree Search (MCTS)",
-                                    "Environment: Connect4"
-                        ]
-            },
-            "ghost-net": {
-                        "title": "Ghost-Net: Edge AI Forest Bioacoustics",
-                        "status": "Completed \u00b7 2026",
-                        "badge": "TinyML & Edge AI",
-                        "date": "2026",
-                        "tags": [
-                                    "TinyML",
-                                    "ESP32",
-                                    "TensorFlow Lite Micro",
-                                    "Audio CNN",
-                                    "MFCC",
-                                    "INT8 Quantization"
-                        ],
-                        "links": [
-                                    {
-                                                "text": "Contact for Schematics & Code \u2197",
-                                                "url": "mailto:gaganbhusal20@gmail.com",
-                                                "external": false
-                                    }
-                        ],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/ghost-net.jpg\" alt=\"Ghost-Net: Edge AI Forest Bioacoustics\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
-                        "overview": "An autonomous, ultra-low-power edge bioacoustic surveillance node engineered to detect illegal deforestation (chainsaws, tree falling), poaching (gunshots), and environmental sounds. Designed for months of unattended field operation powered by small solar panels or batteries.",
-                        "architecture": "Converts raw audio streams into 64-band Mel-Frequency Cepstral Coefficients (MFCC) spectrograms directly on the microcontroller. Features an ultra-lightweight 2D Convolutional Neural Network with depthwise separable layers. The trained model undergoes Post-Training Quantization (PTQ) to INT8 precision and is compiled into C++ byte arrays for TensorFlow Lite Micro.",
-                        "demos": [
-                                    {
-                                                "title": "Real-Time Embedded Classification",
-                                                "desc": "Demonstrated real-time inference on a $4 ESP32 microcontroller with a custom I2S digital microphone module. Classifies 12 environmental sound classes with an inference latency under 50ms while maintaining high noise robustness against tropical rain and wind.",
-                                                "metrics": []
-                                    }
-                        ],
-                        "specs": [
-                                    "Hardware: ESP32 (Xtensa dual-core 240MHz, 520KB SRAM)",
-                                    "Audio Input: INMP441 I2S Digital MEMS Microphone",
-                                    "Feature Pipeline: On-device 64-band MFCC Spectrogram extraction",
-                                    "Inference Runtime: TensorFlow Lite Micro (TFLM) with INT8 quantized weights"
-                        ]
-            },
-            "satellite-sr": {
-                        "title": "Satellite Image Super-Resolution & Spatial Upscaling",
-                        "status": "Active (Current) \u00b7 2026",
-                        "badge": "RA \u00b7 PhD Research Project",
-                        "date": "2026 \u00b7 Current",
-                        "tags": [
-                                    "PyTorch",
-                                    "Computer Vision",
-                                    "Vision Transformers",
-                                    "Super-Resolution",
-                                    "Geospatial UAV",
-                                    "Large-Scale Data"
-                        ],
-                        "links": [],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/satellite.png\" alt=\"Satellite Image Super-Resolution & Spatial Upscaling\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
-                        "overview": "Serving as a Research Assistant contributing the deep learning engineering component of a PhD research project on spatial super-resolution and spatial upscaling for multi-band satellite imagery, training restoration backbones against high-resolution UAV aerial orthomosaics as ground truth. Specific dataset coordinates, model weights, and benchmark leaderboards remain <strong>unpublished, under NDA</strong>.",
-                        "architecture": "<ul class=\"modal-bullets\">\n                        <li><strong>Large-Scale Data Pipeline:</strong> Built the end-to-end data ingestion, normalization, and tile-pairing pipeline in Python/PyTorch, aligning low-resolution multispectral satellite captures with high-resolution aerial UAV orthomosaics into thousands of paired patches.</li>\n                        <li><strong>Spatial Leakage Prevention:</strong> Designed geographic cross-validation splits across distinct geographical regions rather than random sampling, preventing spatial autocorrelation and data leakage across adjacent tiles.</li>\n                        <li><strong>Model Benchmarking &amp; Exploration:</strong> Implemented and compared super-resolution backbones across CNN-based residual networks, GAN-based perceptual loss models, and modern Vision Transformer architectures under standardized evaluation metrics.</li>\n                    </ul>",
-                        "demos": [
-                                    {
-                                                "title": "Project Status &amp; Disclosure",
-                                                "desc": "Active PhD research collaboration. Quantitative evaluation metrics, architectural modifications, and proprietary datasets remain <strong>unpublished, under NDA</strong> pending academic publication.",
-                                                "metrics": []
-                                    }
-                        ],
-                        "specs": [
-                                    "Role: Research Assistant (Deep Learning)",
-                                    "Status: Active \u00b7 Unpublished, under NDA",
-                                    "Frameworks &amp; Tools: PyTorch, CUDA, NumPy, OpenCV, Geospatial Raster Processing",
-                                    "Domains: Remote Sensing, Computer Vision, Multi-Band Super-Resolution"
-                        ]
-            },
-            "pinn": {
-                        "title": "Physics-Informed Neural Networks (PINNs)",
-                        "status": "Completed \u00b7 2025",
-                        "badge": "Scientific Machine Learning",
-                        "date": "2025",
-                        "tags": [
-                                    "SciML",
-                                    "PyTorch",
-                                    "Differential Equations",
-                                    "Streamlit",
-                                    "PINNs"
-                        ],
-                        "links": [
-                                    {
-                                                "text": "GitHub Repository \u2197",
-                                                "url": "https://github.com/GaganBhusal/PINN-Differential-Equations",
-                                                "external": true
-                                    }
-                        ],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/pinn.jpg\" alt=\"Physics-Informed Neural Networks (PINNs)\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
-                        "overview": "A scientific machine learning research tool for solving arbitrary ordinary and partial differential equations (ODEs and PDEs) without requiring labeled solution datasets. The network learns by enforcing governing physical differential equations directly within its loss function.",
-                        "architecture": "Constructed deep fully-connected networks with automatic differentiation (Autograd) computing higher-order partial derivatives. The composite loss enforces initial conditions, boundary conditions, and differential operator residuals. Deployed within an interactive Streamlit application.",
-                        "demos": [],
-                        "specs": [
-                                    "Framework: PyTorch with automatic differentiation",
-                                    "Web Interface: Streamlit with Plotly 3D visualization",
-                                    "Tested Equations: 1D Heat Equation, Wave Equation, Harmonic Oscillators"
-                        ]
-            },
-            "stem-quadruped": {
-                        "title": "Open-Source 8-DOF Quadruped Robot",
-                        "status": "Completed \u00b7 2025",
-                        "badge": "Embedded Robotics",
-                        "date": "2025",
-                        "tags": [
-                                    "Embedded Robotics",
-                                    "Inverse Kinematics",
-                                    "Arduino",
-                                    "ESP32",
-                                    "Quadruped Robot"
-                        ],
-                        "links": [
-                                    {
-                                                "text": "GitHub Repository \u2197",
-                                                "url": "https://github.com/Third-World-Nerd/Robot-Dog-STEM-Kit",
-                                                "external": true
-                                    }
-                        ],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <video autoplay loop muted playsinline poster=\"assets/projects/stem-quadruped.jpg\" controls style=\"width: 100%; max-height: 440px; object-fit: contain; background: #000; display: block;\">\n                    <source src=\"assets/projects/stem-quadruped.mp4\" type=\"video/mp4\">\n                </video>\n                    </div>",
-                        "overview": "An open-source, low-cost 8-DOF quadruped robot co-developed at Third World Nerd.",
-                        "architecture": "Designed a 3D-printable modular chassis housing 8 micro-servos (2 DOF per leg: hip and knee pitch). Implemented trigonometric inverse kinematics running closed-loop on an Arduino micro-controller to generate trot, crawl, and pitch/roll stabilizing gaits. Integrated an ESP32 companion chip executing a quantized wake-word detector.",
-                        "demos": [],
-                        "specs": [
-                                    "Microcontrollers: Arduino Nano (Kinematics) + ESP-32 (Audio & ML)",
-                                    "Kinematics: Closed 2D inverse kinematics",
-                                    "Mechanics: 3D printed chassis, metal-gear micro servos"
-                        ]
-            },
-            "transformer": {
-                        "title": "English to Nepali Machine Translation with Custom Transformer",
-                        "status": "Completed \u00b7 2024\u20132025",
-                        "badge": "Natural Language Processing",
-                        "date": "2024\u20132025",
-                        "tags": [
-                                    "PyTorch",
-                                    "Transformers",
-                                    "NLP",
-                                    "Attention",
-                                    "Machine Translation"
-                        ],
-                        "links": [
-                                    {
-                                                "text": "GitHub Repository \u2197",
-                                                "url": "https://github.com/GaganBhusal/english-nepali-machine-translation-with-custom-transformer",
-                                                "external": true
-                                    }
-                        ],
-                        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/transformer.jpg\" alt=\"English to Nepali Machine Translation with Custom Transformer\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
-                        "overview": "A pure PyTorch implementation of the full encoder-decoder Transformer architecture ('Attention Is All You Need') hand-coded from scratch without using PyTorch's high-level `nn.Transformer` or pre-built attention blocks.",
-                        "architecture": "Implemented scaled dot-product attention, multi-head attention with projection matrices, positional encodings, cross-attention in the decoder, and causal future masking. Includes custom Byte-Pair Encoding (BPE) tokenization.",
-                        "demos": [],
-                        "specs": [
-                                    "Framework: PyTorch",
-                                    "Components: Multi-Head Attention, Cross-Attention, Positional Encoding"
-                        ]
+    "unitree-go2": {
+        "title": "Unitree Go2 Sim-to-Real Quadruped Locomotion",
+        "status": "Completed · Oct 2026",
+        "badge": "Sim-to-Real RL",
+        "date": "2026",
+        "tags": [
+            "Genesis",
+            "PPO",
+            "Unitree Go2",
+            "Domain Randomization",
+            "Sim-to-Real",
+            "CycloneDDS"
+        ],
+        "links": [
+            {
+                "text": "unitree-go2-sim2real ↗",
+                "url": "https://github.com/GaganBhusal/unitree-go2-sim2real",
+                "external": true
             }
+        ],
+        "mediaHtml": "<div class=\"modal-media-box\">\n                        <video autoplay loop muted playsinline poster=\"assets/projects/unitree-go2.jpg\" controls style=\"width: 100%; max-height: 440px; object-fit: contain; background: #000; display: block;\">\n                    <source src=\"assets/projects/unitree-go2.mp4\" type=\"video/mp4\">\n                </video>\n                    </div>",
+        "overview": "Reinforcement learning locomotion policy trained in Genesis simulator and deployed zero-shot onto the physical Unitree Go2 quadruped. Hardware validation demonstrated stable standing, push recovery, and blind omnidirectional walking.",
+        "architecture": "Asymmetric actor-critic (PPO via rsl_rl) trained across 4,096 parallel environments in Genesis with aggressive domain randomization (mass, friction, pushes, actuator PD gains). Commands stream directly over low-level CycloneDDS at 500 Hz.",
+        "demos": [],
+        "specs": [
+            "Hardware: Unitree Go2 Quadruped (12 actuated DOF)",
+            "Interface: Unitree SDK 2 + CycloneDDS (500 Hz LowCmd)",
+            "Simulation: Genesis Simulator (4,096 parallel envs)",
+            "Policy: Asymmetric Actor-Critic (PPO via rsl_rl)"
+        ]
+    },
+    "unitree-g1": {
+        "title": "Unitree G1 Humanoid Motion Imitation",
+        "status": "Completed · 2026",
+        "badge": "Humanoid Robotics",
+        "date": "2026",
+        "tags": [
+            "Unitree G1",
+            "Genesis Simulator",
+            "Mjlab",
+            "Motion Imitation",
+            "Asymmetric PPO",
+            "Kinematic Retargeting"
+        ],
+        "links": [
+            {
+                "text": "unitree-g1-motion-imitation ↗",
+                "url": "https://github.com/GaganBhusal/unitree-g1-motion-imitation",
+                "external": true
+            }
+        ],
+        "mediaHtml": "<div class=\"modal-media-box\">\n                        <video autoplay loop muted playsinline poster=\"assets/projects/unitree-g1.jpg\" controls style=\"width: 100%; max-height: 440px; object-fit: contain; background: #000; display: block;\">\n                    <source src=\"assets/projects/unitree-g1.mp4\" type=\"video/mp4\">\n                </video>\n                    </div>",
+        "overview": "We trained one simulated Unitree G1 policy to reproduce a football kick and a crouch using motion recovered from video.",
+        "architecture": "The pipeline consists of three core stages:\n                <ol class=\"modal-bullets\" style=\"list-style-type: decimal; padding-left: 22px; margin-top: 10px;\">\n                    <li><strong>Human Pose Extraction:</strong> Extract 3D human motion sequences from monocular video demonstrations using GVHMR.</li>\n                    <li><strong>Kinematic Retargeting:</strong> Map human joint trajectories to the kinematic tree, range of motion, and joint limits of the Unitree G1 via GMR.</li>\n                    <li><strong>Asymmetric Actor-Critic RL:</strong> Train an asymmetric actor-critic policy with PPO in Genesis and Mjlab simulators using motion-matching and balance rewards.</li>\n                </ol>",
+        "demos": [
+            {
+                "title": "Simulated Motion Imitation &amp; Evaluation",
+                "desc": "Demonstrated accurate retargeting and robust simulation of dynamic human motions (including complex turns, kicks, and whole-body agility) in both Genesis and Mjlab simulators with stable ground contact and balance.",
+                "metrics": []
+            }
+        ],
+        "specs": [
+            "Platform: Unitree G1 Humanoid Robot (23-DOF)",
+            "Status: Completed · Minor Project",
+            "Pose Estimation: GVHMR (General Video Human Motion Recovery)",
+            "Kinematic Retargeting: GMR (Geometric Motion Retargeting)",
+            "Policy Training: Genesis Simulator &amp; Mjlab + Asymmetric PPO",
+            "Repository: <a href=\"https://github.com/GaganBhusal/unitree-g1-motion-imitation\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: inherit; text-decoration: underline;\">unitree-g1-motion-imitation ↗</a>"
+        ]
+    },
+    "stem-quadruped": {
+        "title": "Open-Source 8-DOF Quadruped Robot",
+        "status": "Completed · 2025",
+        "badge": "Embedded Robotics",
+        "date": "2025",
+        "tags": [
+            "Embedded Robotics",
+            "Inverse Kinematics",
+            "Arduino",
+            "ESP32",
+            "Quadruped Robot"
+        ],
+        "links": [
+            {
+                "text": "GitHub Repository ↗",
+                "url": "https://github.com/Third-World-Nerd/Robot-Dog-STEM-Kit",
+                "external": true
+            }
+        ],
+        "mediaHtml": "<div class=\"modal-media-box\">\n                        <video autoplay loop muted playsinline poster=\"assets/projects/stem-quadruped.jpg\" controls style=\"width: 100%; max-height: 440px; object-fit: contain; background: #000; display: block;\">\n                    <source src=\"assets/projects/stem-quadruped.mp4\" type=\"video/mp4\">\n                </video>\n                    </div>",
+        "overview": "An open-source, low-cost 8-DOF quadruped robot co-developed at Third World Nerd.",
+        "architecture": "Designed a 3D-printable modular chassis housing 8 micro-servos (2 DOF per leg: hip and knee pitch). Implemented trigonometric inverse kinematics running closed-loop on an Arduino micro-controller to generate trot, crawl, and pitch/roll stabilizing gaits. Integrated an ESP32 companion chip executing a quantized wake-word detector.",
+        "demos": [],
+        "specs": [
+            "Microcontrollers: Arduino Nano (Kinematics) + ESP-32 (Audio & ML)",
+            "Kinematics: Closed 2D inverse kinematics",
+            "Mechanics: 3D printed chassis, metal-gear micro servos"
+        ]
+    },
+    "independent": {
+        "title": "Go2 · Independent gait experiments",
+        "status": "2026",
+        "date": "2026",
+        "tags": [
+            "Genesis",
+            "Reinforcement learning",
+            "Terrain"
+        ],
+        "badge": "Genesis",
+        "links": [
+            {
+                "text": "Project on GitHub ↗",
+                "external": true,
+                "url": "https://github.com/GaganBhusal/Quadruped-Locomotion-Reinforcement-Learning"
+            }
+        ],
+        "overview": "In this independent simulation project, I trained a Go2 to move at different speeds over uneven ground. All results here come from Genesis.",
+        "architecture": "I compared a slower gait at about 0.6 m/s with a faster gait around 5 m/s. I varied terrain and training conditions and tested the policies on flat ground, bumps and stairs."
+    },
+    "alphazero": {
+        "title": "AlphaZero from Scratch for Connect-4 Agent",
+        "status": "Completed · 2025",
+        "badge": "Deep Reinforcement Learning",
+        "date": "2025",
+        "tags": [
+            "PyTorch",
+            "Deep RL",
+            "MCTS",
+            "Self-Play",
+            "Connect4",
+            "ResNet"
+        ],
+        "links": [
+            {
+                "text": "GitHub Repository ↗",
+                "url": "https://github.com/GaganBhusal/Self-Play-RL-Alphazero",
+                "external": true
+            }
+        ],
+        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/alphazero.jpg\" alt=\"AlphaZero from Scratch for Connect-4 Agent\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
+        "overview": "A clean PyTorch implementation of DeepMind's AlphaZero algorithm built from first scratch for two player zero sum perfect information board games (here for Connect-4). The system learns from zero prior knowledge strictly through Monte Carlo Tree Search (MCTS) and self-play data generation.",
+        "architecture": "Built with an asymmetric MCTS engine utilizing the PUCT (Polynomial Upper Confidence Trees) exploration formula. Features a shared deep Residual Convolutional Neural Network (ResNet) trunk with two output heads: a policy head predicting move probability distributions, and a value head predicting expected game outcomes in [-1, 1]. Self-play incorporates Dirichlet noise at the search root to encourage exploration.",
+        "demos": [
+            {
+                "title": "Benchmark Against Depth-10 Minimax",
+                "desc": "Validated the trained AlphaZero model on Connect4 against a Minimax agent equipped with alpha-beta pruning up to search depth 10. AlphaZero achieved a 100% win rate against the benchmark after self-play training, demonstrating superhuman tactical depth without hardcoded heuristics.",
+                "metrics": []
+            }
+        ],
+        "specs": [
+            "Framework:  PyTorch",
+            "Neural Architecture: Residual Network (ResNet) with dual policy/value heads",
+            "Search Engine: Monte Carlo Tree Search (MCTS)",
+            "Environment: Connect4"
+        ]
+    },
+    "ghost-net": {
+        "title": "Ghost-Net: Edge AI Forest Bioacoustics",
+        "status": "Completed · 2026",
+        "badge": "TinyML & Edge AI",
+        "date": "2026",
+        "tags": [
+            "TinyML",
+            "ESP32",
+            "TensorFlow Lite Micro",
+            "Audio CNN",
+            "MFCC",
+            "INT8 Quantization"
+        ],
+        "links": [
+            {
+                "text": "GitHub ↗",
+                "url": "https://github.com/GaganBhusal/Ghost-Net",
+                "external": true
+            }
+        ],
+        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/ghost-net.jpg\" alt=\"Ghost-Net: Edge AI Forest Bioacoustics\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
+        "overview": "An autonomous, ultra-low-power edge bioacoustic surveillance node engineered to detect illegal deforestation (chainsaws, tree falling), poaching (gunshots), and environmental sounds. Designed for months of unattended field operation powered by small solar panels or batteries.",
+        "architecture": "Converts raw audio streams into 64-band Mel-Frequency Cepstral Coefficients (MFCC) spectrograms directly on the microcontroller. Features an ultra-lightweight 2D Convolutional Neural Network with depthwise separable layers. The trained model undergoes Post-Training Quantization (PTQ) to INT8 precision and is compiled into C++ byte arrays for TensorFlow Lite Micro.",
+        "demos": [
+            {
+                "title": "Real-Time Embedded Classification",
+                "desc": "Demonstrated real-time inference on a $4 ESP32 microcontroller with a custom I2S digital microphone module. Classifies 12 environmental sound classes with an inference latency under 50ms while maintaining high noise robustness against tropical rain and wind.",
+                "metrics": []
+            }
+        ],
+        "specs": [
+            "Hardware: ESP32 (Xtensa dual-core 240MHz, 520KB SRAM)",
+            "Audio Input: INMP441 I2S Digital MEMS Microphone",
+            "Feature Pipeline: On-device 64-band MFCC Spectrogram extraction",
+            "Inference Runtime: TensorFlow Lite Micro (TFLM) with INT8 quantized weights"
+        ]
+    },
+    "transformer": {
+        "title": "English to Nepali Machine Translation with Custom Transformer",
+        "status": "Completed · 2024–2025",
+        "badge": "Natural Language Processing",
+        "date": "2024–2025",
+        "tags": [
+            "PyTorch",
+            "Transformers",
+            "NLP",
+            "Attention",
+            "Machine Translation"
+        ],
+        "links": [
+            {
+                "text": "GitHub Repository ↗",
+                "url": "https://github.com/GaganBhusal/english-nepali-machine-translation-with-custom-transformer",
+                "external": true
+            }
+        ],
+        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/transformer.jpg\" alt=\"English to Nepali Machine Translation with Custom Transformer\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
+        "overview": "A pure PyTorch implementation of the full encoder-decoder Transformer architecture ('Attention Is All You Need') hand-coded from scratch without using PyTorch's high-level `nn.Transformer` or pre-built attention blocks.",
+        "architecture": "Implemented scaled dot-product attention, multi-head attention with projection matrices, positional encodings, cross-attention in the decoder, and causal future masking. Includes custom Byte-Pair Encoding (BPE) tokenization.",
+        "demos": [],
+        "specs": [
+            "Framework: PyTorch",
+            "Components: Multi-Head Attention, Cross-Attention, Positional Encoding"
+        ]
+    },
+    "pinn": {
+        "title": "Physics-Informed Neural Networks (PINNs)",
+        "status": "Completed · 2025",
+        "badge": "Scientific Machine Learning",
+        "date": "2025",
+        "tags": [
+            "SciML",
+            "PyTorch",
+            "Differential Equations",
+            "Streamlit",
+            "PINNs"
+        ],
+        "links": [
+            {
+                "text": "GitHub Repository ↗",
+                "url": "https://github.com/GaganBhusal/PINN-Differential-Equations",
+                "external": true
+            }
+        ],
+        "mediaHtml": "<div class=\"modal-media-box\">\n                        <img src=\"assets/projects/pinn.jpg\" alt=\"Physics-Informed Neural Networks (PINNs)\" style=\"width: 100%; max-height: 440px; object-fit: cover; display: block;\">\n                    </div>",
+        "overview": "A scientific machine learning research tool for solving arbitrary ordinary and partial differential equations (ODEs and PDEs) without requiring labeled solution datasets. The network learns by enforcing governing physical differential equations directly within its loss function.",
+        "architecture": "Constructed deep fully-connected networks with automatic differentiation (Autograd) computing higher-order partial derivatives. The composite loss enforces initial conditions, boundary conditions, and differential operator residuals. Deployed within an interactive Streamlit application.",
+        "demos": [],
+        "specs": [
+            "Framework: PyTorch with automatic differentiation",
+            "Web Interface: Streamlit with Plotly 3D visualization",
+            "Tested Equations: 1D Heat Equation, Wave Equation, Harmonic Oscillators"
+        ]
+    }
 };
 
         const modal = document.getElementById('project-modal');
@@ -864,10 +667,14 @@
             `;
 
             modal.style.display = 'flex';
+            modal.setAttribute('aria-label', data.title);
+            document.querySelector('.portfolio-wrap').inert = true;
+            modal.querySelector('.project-modal-dialog').scrollTop = 0;
             modal.offsetHeight;
             modal.classList.add('active');
             document.body.style.overflow = 'hidden';
             modal.setAttribute('aria-hidden', 'false');
+            modalClose.focus();
 
             const modalVideo = modalContent.querySelector('video');
             if (modalVideo) {
@@ -880,6 +687,8 @@
 
         function closeProjectModal() {
             modal.classList.remove('active');
+            document.querySelector('.portfolio-wrap').inert = false;
+            returnFocus?.focus({preventScroll:true});
             document.body.style.overflow = '';
             modal.setAttribute('aria-hidden', 'true');
             setTimeout(() => {
@@ -890,13 +699,14 @@
             }, 200);
         }
 
-        // Open modal when card clicked
+        let returnFocus;
         document.querySelectorAll('.port-card').forEach(card => {
             card.addEventListener('click', (e) => {
                 // If clicked an external link directly, let it open
                 if (e.target.closest('a')) return;
                 const projectId = card.getAttribute('data-project-id');
                 if (projectId) {
+                    returnFocus = card.querySelector('.details');
                     openProjectModal(projectId);
                 }
             });
@@ -911,33 +721,32 @@
             }
         });
 
-        // Autoplay guarantee for card background videos
-        function playCardVideos() {
-            document.querySelectorAll('.port-card-media-box video').forEach(video => {
-                video.muted = true;
-                video.defaultMuted = true;
-                video.playsInline = true;
-                const promise = video.play();
-                if (promise !== undefined) {
-                    promise.catch(() => {
-                        const unlock = () => {
-                            video.play().catch(() => {});
-                        };
-                        window.addEventListener('click', unlock, { once: true });
-                        window.addEventListener('scroll', unlock, { once: true });
-                        window.addEventListener('touchstart', unlock, { once: true });
-                    });
-                }
+        const demos = document.querySelectorAll('.port-card video');
+        const playback = document.getElementById('playback');
+        function setPlayback(play) {
+            playback.textContent = play ? 'Pause demos' : 'Play demos';
+            demos.forEach(video => {
+                video.autoplay = play;
+                if (play) video.play().catch(() => {});
+                else video.pause();
             });
         }
-
-        window.addEventListener('DOMContentLoaded', playCardVideos);
-        window.addEventListener('load', playCardVideos);
+        playback.onclick = () => setPlayback(playback.textContent === 'Play demos');
+        setPlayback(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+        document.querySelectorAll('.port-card').forEach(card => {
+            const trigger = document.createElement('button');
+            trigger.className = 'details';
+            trigger.textContent = 'View project →';
+            trigger.setAttribute('aria-label', 'View ' + card.querySelector('h3').textContent.trim());
+            card.querySelector('.port-card-footer-row').append(trigger);
+        });
 
         // Check hash on load (e.g. #unitree-go2)
         window.addEventListener('load', () => {
             const hash = window.location.hash.replace('#', '').replace('project-', '');
-            if (hash && projectsData[hash]) {
+            if (Object.hasOwn(projectsData, hash)) {
+                const group = document.querySelector('[data-project-id="' + hash + '"]').closest('details');
+                if (group) group.open = true;
                 openProjectModal(hash);
             }
         });
